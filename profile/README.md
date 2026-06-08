@@ -42,7 +42,7 @@ We specialize in building scalable, modern software — from web applications an
 
 | Project | Description | Status |
 |---------|-------------|--------|
-| 🛒 **ExiusCart** | A powerful e-commerce platform | 🔒 Private |
+| 🛒 **ExiusCart** | A powerful all in business management platform | 🔒 Private |
 | *(more coming soon)* | Stay tuned for open-source releases | 🔜 |
 
 ---
@@ -51,7 +51,7 @@ We specialize in building scalable, modern software — from web applications an
 
 We're always open to collaborations, partnerships, and exciting new projects.
 
-- 📧 **Email:** [admin@nexcodenova.com](mailto:admin@nexcodenova.com)
+- 📧 **Email:** [info@nexcodenova.com](mailto:info@nexcodenova.com)
 - 🌐 **Website:** [www.nexcodenova.com](https://www.nexcodenova.com)
 - 💼 **Careers:** Check out open roles at [NexCode Nova Careers](https://www.nexcodenova.com/careers)
 
@@ -60,7 +60,7 @@ We're always open to collaborations, partnerships, and exciting new projects.
 ## 🏢 Legal
 
 NexCode Nova is a brand of **Fairam Private Limited**.  
-© 2024 Fairam Private Limited. All rights reserved.
+© 2026 Fairam Private Limited. All rights reserved.
 
 ---
 
